@@ -7,6 +7,7 @@ feature list:
 - rgb underlights
 - keycaps?
 - case: aluminum, colour: idk
+- gasket mount
 - wireless mode?
     - bluetooth, wifi usb smth smth
 
