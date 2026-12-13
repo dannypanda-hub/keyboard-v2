@@ -3,21 +3,31 @@
 *.kicad_prl
 *-cache.lib
 *-cache.dcm
-*.bak
 *.kicad_sch-bak
 *.kicad_pcb-bak
 fp-info-cache
 _autosave-*
-*.lck
-*.net
+/pcb/**/*.net
 
 # SolidWorks
 ~$*
-*.SLDLFP
 *.swp
-*.tmp
 
-# OS
+# PSpice
+/simulation/**/*.dat
+/simulation/**/*.out
+/simulation/**/*.log
+/simulation/**/*.dbk
+
+# Local file history
+.history/
+
+# Temporary, backup and lock files
+*.bak
+*.tmp
+*.lck
+
+# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
