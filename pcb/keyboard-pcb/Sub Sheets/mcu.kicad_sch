@@ -2112,7 +2112,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 114.3) (xy 119.38 114.3)
+			(xy 116.84 114.3) (xy 119.38 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2172,7 +2172,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 111.76) (xy 119.38 111.76)
+			(xy 116.84 111.76) (xy 119.38 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2400,25 +2400,27 @@
 		)
 		(uuid "fbbbb02f-a8b6-4258-8a69-58f395993dd7")
 	)
-	(label "USB_D-"
-		(at 111.76 111.76 0)
+	(hierarchical_label "USB_D-"
+		(shape input)
+		(at 116.84 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "828c34c6-bfb9-4aec-98b8-44955d58ad34")
+		(uuid "000cfdb9-b56a-4e2c-af58-416eb280f42b")
 	)
-	(label "USB_D+"
-		(at 111.76 114.3 0)
+	(hierarchical_label "USB_D+"
+		(shape input)
+		(at 116.84 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "ae7e561e-9b17-4e40-aee0-839eed3c92d9")
+		(uuid "ca20e4b6-2ed5-4d4f-a030-d9274767e40c")
 	)
 	(symbol
 		(lib_id "power:VCC")
@@ -2432,7 +2434,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25f1e448-a4c8-4506-9854-0c3a28d65bcd")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR057"
 			(at 170.18 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2492,7 +2494,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR046")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -2510,7 +2512,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e5df29d-923c-4c67-820f-db58bcb01bf5")
-		(property "Reference" "R4"
+		(property "Reference" "R24"
 			(at 123.19 120.65 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2572,7 +2574,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "R4")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -2591,7 +2593,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "312e4837-2e43-4325-9649-799acbd7ebbb")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR056"
 			(at 110.49 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2651,7 +2653,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR049")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -2669,7 +2671,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3cd91cca-6e26-4f15-97eb-6ba67cd8bb64")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR061"
 			(at 140.97 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -2729,7 +2731,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR012")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -2747,7 +2749,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "43b33bbc-1036-4c31-aa64-cd134a96870f")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR054"
 			(at 130.81 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2808,7 +2810,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR043")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -2826,7 +2828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "489325c7-e739-4df5-9dc4-f195dbe5541a")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR053"
 			(at 120.65 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2887,7 +2889,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR040")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -2904,7 +2906,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4a6cddf5-ca3e-4312-b754-7864d01d98d0")
-		(property "Reference" "R14"
+		(property "Reference" "R21"
 			(at 106.68 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2968,7 +2970,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "R14")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -2986,7 +2988,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55a7d6f5-fb17-42f1-9589-5d8bdbe25918")
-		(property "Reference" "C9"
+		(property "Reference" "C13"
 			(at 54.61 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3050,7 +3052,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "C9")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -3151,7 +3153,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e36039e-03a8-455a-a1f1-9e910aef9591")
-		(property "Reference" "R3"
+		(property "Reference" "R23"
 			(at 123.19 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3213,7 +3215,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "R3")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -3312,7 +3314,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "919a4a94-dc38-474f-98ac-8c3103f3469d")
-		(property "Reference" "C10"
+		(property "Reference" "C15"
 			(at 186.69 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3378,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "C10")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -3395,7 +3397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9346225e-042c-4510-a510-cbd00dc17e9a")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR052"
 			(at 110.49 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -3455,7 +3457,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR048")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -3473,7 +3475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "97d63fb3-b069-4295-a352-2754e1a002dc")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR060"
 			(at 170.18 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3533,7 +3535,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR047")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -3551,7 +3553,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e57d4ea-a7a7-4b68-824a-0f3e62a9bbe5")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR051"
 			(at 80.01 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3611,7 +3613,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR044")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -3629,7 +3631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a45ced3a-da49-4710-bda9-d852a0204ecf")
-		(property "Reference" "R13"
+		(property "Reference" "R22"
 			(at 173.99 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3693,7 +3695,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "R13")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -3711,7 +3713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d50e8577-93c3-4663-92a8-ed49ba1e2622")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR058"
 			(at 158.75 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3772,7 +3774,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR041")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -3790,7 +3792,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e37c3250-f97b-4f2d-be69-2bca56320d76")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR055"
 			(at 80.01 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3850,7 +3852,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR045")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -3868,7 +3870,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4925ec4-f809-4eb8-a75a-4c3a8fa5d334")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR059"
 			(at 158.75 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3929,7 +3931,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "#PWR042")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -3947,7 +3949,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7fa7bd5-b1d3-48b0-88a2-110a165ffa11")
-		(property "Reference" "U1"
+		(property "Reference" "U5"
 			(at 140.97 48.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4219,7 +4221,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "U1")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -4237,7 +4239,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fcbf6a00-877d-4659-91cb-00afb5834117")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 76.2 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4301,7 +4303,7 @@
 		(instances
 			(project "keyboard-pcb"
 				(path "/a1bbf9d8-d425-4641-8a25-e0847168754c/f1b7a0c9-2fef-4477-905a-0a1bc1f39270"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
