@@ -2769,6 +2769,16 @@
 		)
 		(uuid "a3d9df51-5437-44b1-9867-b3e3477bdde7")
 	)
+	(text "C5 change from 4.7 to 33 from simulations"
+		(exclude_from_sim no)
+		(at 46.736 16.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b2ee6821-3911-478c-9153-122a04d770a3")
+	)
 	(text "C15127"
 		(exclude_from_sim no)
 		(at 73.406 151.638 0)
@@ -8412,7 +8422,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF 16V X7R"
+		(property "Value" "33uF 16V X7R"
 			(at 48.26 30.4799 0)
 			(show_name no)
 			(do_not_autoplace no)

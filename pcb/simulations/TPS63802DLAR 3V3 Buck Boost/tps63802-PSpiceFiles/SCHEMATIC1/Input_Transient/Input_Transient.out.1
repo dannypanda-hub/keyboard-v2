@@ -1,0 +1,69 @@
+
+**** 12/13/26 16:59:53 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Input_Transient"  [ c:\users\dpena\onedrive\documents\github repos\keyboard-v2\pcb\simulations\tps63802dlar 
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Input_Transient.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 1.4ms 0 100ns 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 NOISE(alias(*)) 
+.PROBE64 N([VCC_SYS])
+.PROBE64 N([KB_EN])
+.PROBE64 N([N00184])
+.PROBE64 N([VCC_3V3])
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS63802
+X_U1         0 KB_EN N00304 0 N00129 N00136 0 N00184 VCC_SYS VCC_3V3
++  TPS63802_TRANS
+L_L1         N00129 N00136  0.47u  
+R_R1         N00184 VCC_3V3  100k TC=0,0 
+R_R2         N00304 VCC_3V3  511k TC=0,0 
+R_R3         0 N00304  91k TC=0,0 
+R_R4         0 VCC_3V3  66 TC=0,0 
+C_C1         0 VCC_SYS  10u  TC=0,0 
+C_C2         0 VCC_3V3  22u  TC=0,0 
+C_C3         0 VCC_3V3  10u  TC=0,0 
+C_C4         0 VCC_3V3  100n  TC=0,0 
+I_I1         VCC_3V3 0 DC 0Adc AC 0Aac
++PULSE 0A 0A 700us 1us 1us 300us 2ms
+V_V1         M_UN0001 M_UN0002 3Vdc
+V_V2         VCC_SYS 0  
++PULSE 4.4V 3V 700us 10us 10us 300us 2ms
+V_V3         KB_EN 0  
++PULSE 0 3V 5us 1us 1us 10ms 20ms
+
+**** RESUMING Input_Transient.cir ****
+.END
+
+ERROR(ORPSIM-15141): Less than 2 connections at node M_UN0001.
+
+ERROR(ORPSIM-15141): Less than 2 connections at node M_UN0002.
+
+ERROR(ORPSIM-15142): Node M_UN0001 is floating
+
+ERROR(ORPSIM-15142): Node M_UN0002 is floating
+

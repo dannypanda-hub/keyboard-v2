@@ -1,0 +1,1589 @@
+
+**** 12/13/26 15:46:25 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Startup"  [ c:\users\dpena\onedrive\documents\github repos\keyboard-v2\pcb\simulations\tps63802dlar 3v3 buck
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "Startup.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+* From [PSPICE NETLIST] section of C:\cds_spb_home\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 1ms 0 100ns 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 NOISE(alias(*)) 
+.PROBE64 N([VCC_SYS])
+.PROBE64 N([N00184])
+.PROBE64 N([VCC_3V3])
+.PROBE64 N([KB_EN])
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS63802
+X_U1         0 KB_EN N00304 0 N00129 N00136 0 N00184 VCC_SYS VCC_3V3
++  TPS63802_TRANS
+L_L1         N00129 N00136  0.47u  
+R_R1         N00184 VCC_3V3  100k TC=0,0 
+R_R2         N00304 VCC_3V3  511k TC=0,0 
+R_R3         0 N00304  91k TC=0,0 
+R_R4         0 VCC_3V3  66 TC=0,0 
+C_C1         0 VCC_SYS  10u  TC=0,0 
+C_C2         0 VCC_3V3  22u  TC=0,0 
+V_V1         VCC_SYS 0 3Vdc
+V_V2         KB_EN 0  
++PULSE 0V 3V 05us 1us 1us 10ms 20ms
+
+**** RESUMING Startup.cir ****
+.END
+
+**** 12/13/26 15:46:25 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Startup"  [ c:\users\dpena\onedrive\documents\github repos\keyboard-v2\pcb\simulations\tps63802dlar 3v3 buck
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               D_D1            D_body          
+          IS    1.000000E-15    1.000000E-15 
+           N     .1              .7          
+          RS     .05             .05         
+          TT   10.000000E-12   10.000000E-12 
+
+
+               X_U1.X_U_GMI_U2.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_PG_U14.d_d1 
+          IS    1.000000E-15 
+           N     .1          
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U684.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U691.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U674.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U687.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U682.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U689.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U663.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U673.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U678.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U656.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U664.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U662.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U666.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U669.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_OFFtimer_U657.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_BBMode_U664.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_BBMode_U663.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_BBMode_U665.d_d1 
+          IS    1.000000E-15 
+           N     .01         
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U_Mode_U841.d_d1 
+          IS    1.000000E-15 
+           N     .1          
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+**** 12/13/26 15:46:25 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Startup"  [ c:\users\dpena\onedrive\documents\github repos\keyboard-v2\pcb\simulations\tps63802dlar 3v3 buck
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U_EA_S1._U_EA_S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_GMI_U831.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_PG_S1._U_PG_S1 
+         RON   23            
+        ROFF  100.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S34._U_OFFtimer_S34 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S37._U_OFFtimer_S37 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S35._U_OFFtimer_S35 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S43._U_OFFtimer_S43 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S42._U_OFFtimer_S42 
+         RON  350            
+        ROFF   10.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_U859.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_OFFtimer_U847.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_OFFtimer_U761.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_OFFtimer_U759.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_OFFtimer_S44._U_OFFtimer_S44 
+         RON    1.200000E+03 
+        ROFF   10.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S31._U_OFFtimer_S31 
+         RON    2.500000E+03 
+        ROFF    5.000000E+03 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S33._U_OFFtimer_S33 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_S32._U_OFFtimer_S32 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .2          
+        VOFF     .8          
+
+
+               X_U1.X_U_OFFtimer_S39._U_OFFtimer_S39 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .4          
+        VOFF     .45         
+
+
+               X_U1.X_U_OFFtimer_S40._U_OFFtimer_S40 
+         RON    2.500000E+03 
+        ROFF   10.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_OFFtimer_U760.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_OFFtimer_S41._U_OFFtimer_S41 
+         RON    1.000000E-03 
+        ROFF   30.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_BBMode_U833.s1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U_Driver_S1._U_Driver_S1 
+         RON     .047        
+        ROFF  100.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_Driver_S2._U_Driver_S2 
+         RON     .034        
+        ROFF  100.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_Driver_S5._U_Driver_S5 
+         RON   23            
+        ROFF  100.000000E+09 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_Driver_S3._U_Driver_S3 
+         RON     .044        
+        ROFF  100.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U_Driver_S4._U_Driver_S4 
+         RON     .022        
+        ROFF  100.000000E+06 
+         VON     .8          
+        VOFF     .2          
+
+
+**** 12/13/26 15:46:25 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Startup"  [ c:\users\dpena\onedrive\documents\github repos\keyboard-v2\pcb\simulations\tps63802dlar 3v3 buck
+
+
+ ****     INITIAL TRANSIENT SOLUTION       TEMPERATURE =   27.000 DEG C
+
+
+******************************************************************************
+
+
+
+ NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE     NODE   VOLTAGE
+
+
+(KB_EN)    0.0000  (N00129)     .3024 (N00136)     .3024 (N00184) 317.4E-12     
+
+(N00304) 208.7E-09 (VCC_3V3) 1.380E-06                   (VCC_SYS)    3.0000    
+
+(X_U1.B1)    0.0000                   (X_U1.IVP)    0.0000                      
+
+(X_U1.OVP)    0.0000                  (X_U1.PWM)    0.0000                      
+
+(X_U1.ZCD)    0.0000                  (X_U1.BUCK)    0.0000                     
+
+(X_U1.COMP)    1.0823                 (X_U1.FPWM)    0.0000                     
+
+(X_U1.SDWN)    0.0000                 (X_U1.BOOST)    0.0000                    
+
+(X_U1.EN_OK)    0.0000                (X_U1.ISENSE) 26.98E-09                   
+
+(X_U1.SDWN_B)    1.0000               (X_U1.TONMAX)    0.0000                   
+
+(X_U1.VIN_OK)    1.0000               (X_U1.BB_MODE)    0.0000                  
+
+(X_U1.IVP_ACT)    0.0000              (X_U1.PWM_INT)    0.0000                  
+
+(X_U1.U_EA_SS) 2.397E-15              (X_U1.BB_HDRV1)    0.0000                 
+
+(X_U1.BB_HDRV2)    0.0000             (X_U1.BB_LDRV1)    0.0000                 
+
+(X_U1.BB_LDRV2)    1.0000             (X_U1.NO_FAULT)    0.0000                 
+
+(X_U1.PFM_MODE)    1.0000             (X_U1.U_GMI_XX)    0.0000                 
+
+(X_U1.BB_MODE_B)    1.0000            (X_U1.BB_REGION)    0.0000                
+
+(X_U1.IND_SENSE) 23.96E-09            (X_U1.MODE_HIGH)    0.0000                
+
+(X_U1.N16829483)    1.0000            (X_U1.N16907366)    1.0000                
+
+(X_U1.N16907473)    1.0000            (X_U1.N16907607)    1.0000                
+
+(X_U1.N16907623)    1.0000            (X_U1.N16910115)    1.0000                
+
+(X_U1.N16910144)    1.0000            (X_U1.N16910398)    1.0000                
+
+(X_U1.N16910468)    1.0000            (X_U1.N16910561)    1.0000                
+
+(X_U1.N16910663)    1.0000            (X_U1.N16910725)    1.0000                
+
+(X_U1.N16910850)    1.0000            (X_U1.N16910853)    1.0000                
+
+(X_U1.N16941786)    1.0000            (X_U1.N16942405)    1.0000                
+
+(X_U1.N17648959)    1.0000            (X_U1.N17677210)    0.0000                
+
+(X_U1.N18432614)    1.0000            (X_U1.N18787013)    1.0000                
+
+(X_U1.PRE_HDRV1)    0.0000            (X_U1.PRE_HDRV2)    1.0000                
+
+(X_U1.PRE_LDRV1)    1.0000            (X_U1.PRE_LDRV2)    0.0000                
+
+(X_U1.PWM_RESET)    0.0000            (X_U1.PWM_START)    0.0000                
+
+(X_U1.SKIPPAUSE)    1.0000            (X_U1.U_EA_VREF) 2.397E-15                
+
+(X_U1.X_U1.YINT)    0.0000            (X_U1.X_U2.YINT)    1.0000                
+
+(X_U1.U_EA_SSEND)    0.0000           (X_U1.U_GMI_ISWF)   -2.0000               
+
+(X_U1.U_PG_PG_FB)    0.0000           (X_U1.BOOST_ENTRY)    0.0000              
+
+(X_U1.DISCH1_SOME)    0.0000          (X_U1.DISCH2_SOME)    0.0000              
+
+(X_U1.DISCH3_SOME)    0.0000          (X_U1.PWM_TRIGGER)    0.0000              
+
+(X_U1.U_EA_N00231)     .6000          (X_U1.U_EA_N04642)    1.0823              
+
+(X_U1.U_EA_N05897)    1.1750          (X_U1.U_EA_N43040)    1.1200              
+
+(X_U1.U_EA_N76861)    1.1950          (X_U1.U_EA_N76869)     .0200              
+
+(X_U1.U_EA_N76909)    0.0000          (X_U1.U_GMI_BLNCK)    0.0000              
+
+(X_U1.U_GMI_ICTRL)     .3608          (X_U1.U_PG_N00172)    5.7000              
+
+(X_U1.U_PG_N00464)     .4750          (X_U1.U_PG_N00552)     .0250              
+
+(X_U1.X_U_EA_U3.1)    0.0000          (X_U1.X_U_PG_U2.1)    0.0000              
+
+(X_U1.X_U_PG_U3.1)    0.0000          (X_U1.X_U_PG_U6.1)    0.0000              
+
+(X_U1.BB_EXIT_BUCK)    0.0000         (X_U1.PG_LOGIC_OUT)    0.0000             
+
+(X_U1.U_EA_BANDGAP)     .5000         (X_U1.U_EA_N114925)    1.0000             
+
+(X_U1.VI_GR_VO_NEW)    1.0000         (X_U1.VO_GR_VI_NEW)    0.0000             
+
+(X_U1.BB_EXIT_BOOST)    0.0000        (X_U1.BB_REGION_NEW)    0.0000            
+
+(X_U1.SKIPPAUSE_BAR)    0.0000        (X_U1.TIMER_EXPIRES)    0.0000            
+
+(X_U1.U_EA_VREF_INT) 2.397E-15        (X_U1.U_Mode_N02181)    1.7000            
+
+(X_U1.U_Mode_N02189)     .4500        (X_U1.U_Mode_N04389)    1.1000            
+
+(X_U1.U_Mode_N04397)     .1000        (X_U1.U_Mode_N04678)    1.2000            
+
+(X_U1.U_Mode_N04686)     .4000        (X_U1.U_OFFtimer_QA)    0.0000            
+
+(X_U1.U_OFFtimer_QB)    0.0000        (X_U1.X_U_Mode_U1.1)    0.0000            
+
+(X_U1.X_U_Mode_U2.1)    1.0000        (X_U1.X_U_Mode_U3.1)    0.0000            
+
+(X_U1.BB_ENTRY_BOOST)    0.0000       (X_U1.OVP_VOUT_DISCH)    0.0000           
+
+(X_U1.U_Driver_HDRV1)    0.0000       (X_U1.U_Driver_HDRV2)    0.0000           
+
+(X_U1.U_Driver_LDRV1)    0.0000       (X_U1.U_Driver_LDRV2)    0.0000           
+
+(X_U1.U_EA_N16768276)    0.0000       (X_U1.U_EA_N16768288)    1.5000           
+
+(X_U1.U_EA_N16768328)     .0750       (X_U1.U_EA_VREF_FEED) 76.00E-12           
+
+(X_U1.U_GMI_CL_LIMIT)    4.5000       (X_U1.U_OFFtimer_VDC)    5.8000           
+
+(X_U1.U_PG_N16765851)     .1500       (X_U1.U_PG_N16768007)    5.7000           
+
+(X_U1.U_PG_N16768069)     .1500       (X_U1.U_PG_N16773421)    1.0000           
+
+(X_U1.U_PG_N16813847)    1.0000       (X_U1.U_PG_N16815252)    1.0000           
+
+(X_U1.VIN_GR_VO_BUCK)    1.0000       (X_U1.VO_GR_VI_BOOST)    0.0000           
+
+(X_U1.X_U_EA_U1.YINT)    0.0000       (X_U1.X_U_EA_U3.INM1)     .1127           
+
+(X_U1.X_U_EA_U3.INP1)    0.0000       (X_U1.X_U_EA_U3.INP2)    0.0000           
+
+(X_U1.X_U_EA_U4.YINT)    1.0000       (X_U1.X_U_EA_U5.YINT)    1.0000           
+
+(X_U1.X_U_EA_U6.YINT)    1.0000       (X_U1.X_U_EA_U9.YINT)    0.0000           
+
+(X_U1.X_U_GMI_U2.my5)    1.0000       (X_U1.X_U_GMI_U2.qbr)    1.0000           
+
+(X_U1.X_U_GMI_U2.qqq) 2.002E-15       (X_U1.X_U_PG_U2.INM1)     .4750           
+
+(X_U1.X_U_PG_U2.INP1)    0.0000       (X_U1.X_U_PG_U2.INP2)    0.0000           
+
+(X_U1.X_U_PG_U3.INM1)    5.7000       (X_U1.X_U_PG_U3.INP1)    0.0000           
+
+(X_U1.X_U_PG_U3.INP2)    0.0000       (X_U1.X_U_PG_U6.INM1)    2.7000           
+
+(X_U1.X_U_PG_U6.INP1)    0.0000       (X_U1.X_U_PG_U6.INP2)    0.0000           
+
+(X_U1.X_U_PG_U9.YINT)    1.0000       (X_U1.U_Driver_N00199)    3.0000          
+
+(X_U1.U_Driver_N00214)     .3024      (X_U1.U_GMI_N16771084)    0.0000          
+
+(X_U1.U_GMI_N16771134) 75.79E-30      (X_U1.U_GMI_N16771188)    1.0000          
+
+(X_U1.U_GMI_N16850824)    0.0000      (X_U1.U_GMI_N16949901)    0.0000          
+
+(X_U1.U_GMI_N16985147)    1.0000      (X_U1.U_OFFtimer_1VDC)    1.0000          
+
+(X_U1.U_OFFtimer_BOON)    1.0000      (X_U1.U_OFFtimer_BUOF)    0.0000          
+
+(X_U1.U_OFFtimer_ZCDB)    1.0000      (X_U1.X_U_EA_U8.YINT1)    1.0000          
+
+(X_U1.X_U_EA_U8.YINT2)    1.0000      (X_U1.X_U_EA_U8.YINT3)    1.0000          
+
+(X_U1.X_U_GMI_U1.Yint)    0.0000      (X_U1.X_U_GMI_U2.qint) 2.002E-15          
+
+(X_U1.X_U_GMI_U3.Yint)    0.0000      (X_U1.X_U_GMI_U831.ch)    0.0000          
+
+(X_U1.X_U_PG_U10.YINT)    1.0000      (X_U1.X_U_PG_U11.YINT)    0.0000          
+
+(X_U1.X_U_PG_U13.YINT)    1.0000      (X_U1.X_U_PG_U14.inp1)    1.0000          
+
+(X_U1.X_U_PG_U14.yin1)    1.0000      (X_U1.X_U_PG_U14.yin2)    1.0000          
+
+(X_U1.X_U_PG_U14.yin3)    1.0000      (X_U1.X_U_PG_U14.yin4)    1.0000          
+
+(X_U1.U_Driver_PWM_BAR)    1.0000     (X_U1.U_GMI_BUCK_RESET)    0.0000         
+
+(X_U1.U_Mode_N16786866)    0.0000     (X_U1.U_OFFtimer_BOCOM)-50.78E-30         
+
+(X_U1.U_OFFtimer_BUCOM)    0.0000     (X_U1.U_OFFtimer_TSBY2) 1.466E-06         
+
+(X_U1.U_OFFtimer_TSBY5) 133.3E-09     (X_U1.U_PG_PGBAR_DELAY)    1.0000         
+
+(X_U1.X_U_GMI_U2.myvss)    0.0000     (X_U1.X_U_Mode_U1.INM1)    1.2000         
+
+(X_U1.X_U_Mode_U1.INP1)    0.0000     (X_U1.X_U_Mode_U1.INP2)    0.0000         
+
+(X_U1.X_U_Mode_U2.INM1)   -1.3000     (X_U1.X_U_Mode_U2.INP1)    0.0000         
+
+(X_U1.X_U_Mode_U2.INP2)     .4500     (X_U1.X_U_Mode_U3.INM1)    1.1000         
+
+(X_U1.X_U_Mode_U3.INP1)    0.0000     (X_U1.X_U_Mode_U3.INP2)    0.0000         
+
+(X_U1.INDUCTOR_COMP_OUT)    0.0000    (X_U1.U_Driver_HDRV1_OK)    0.0000        
+
+(X_U1.U_Driver_HDRV2_OK)    1.0000    (X_U1.U_Driver_LDRV1_OK)    0.0000        
+
+(X_U1.U_Driver_LDRV2_OK)    0.0000    (X_U1.U_OFFtimer_BB_RST)    1.0000        
+
+(X_U1.U_OFFtimer_BUCK_B)    1.0000    (X_U1.U_OFFtimer_QA_BAR)    1.0000        
+
+(X_U1.U_OFFtimer_QB_BAR)    1.0000    (X_U1.U_OFFtimer_TONBY2) 161.3E-09        
+
+(X_U1.U_OFFtimer_TONBY3) 214.0E-09    (X_U1.U_OFFtimer_TONBY4) 133.3E-09        
+
+(X_U1.U_OFFtimer_TONBY6) 134.0E-09    (X_U1.X_U_BBMode_U847.1)    1.0000        
+
+(X_U1.X_U_BBMode_U848.1)    0.0000    (X_U1.X_U_BBMode_U849.1)    1.0000        
+
+(X_U1.X_U_BBMode_U850.1)    0.0000    (X_U1.X_U_GMI_U702.YINT)    0.0000        
+
+(X_U1.X_U_GMI_U825.YINT)    0.0000    (X_U1.X_U_GMI_U831.meas)    0.0000        
+
+(X_U1.X_U_GMI_U833.YINT)    0.0000    (X_U1.X_U_GMI_U840.YINT)    0.0000        
+
+(X_U1.X_U_GMI_U841.YINT)    1.0000    (X_U1.X_U_GMI_U842.YINT)    0.0000        
+
+(X_U1.PWM_RESET_20N_SHOT)    0.0000   (X_U1.U_BBMode_N16941782)    0.0000       
+
+(X_U1.U_BBMode_N16941801)    0.0000   (X_U1.U_BBMode_N16942067)    0.0000       
+
+(X_U1.U_BBMode_N16942156)    0.0000   (X_U1.U_BBMode_N16943295)    0.0000       
+
+(X_U1.U_BBMode_N16943742)    0.0000   (X_U1.U_BBMode_N16952584)    1.0000       
+
+(X_U1.U_BBMode_N16962277)    -.3700   (X_U1.U_BBMode_N16962322)    2.6300       
+
+(X_U1.U_BBMode_N16962369)     .0500   (X_U1.U_BBMode_N16962427)     .0500       
+
+(X_U1.U_BBMode_N17026774)     .0100   (X_U1.U_BBMode_N17026781)    2.9900       
+
+(X_U1.U_BBMode_N17026834)     .0100   (X_U1.U_BBMode_N17026837)    -.0100       
+
+(X_U1.U_BBMode_SDWN_SHOT)    0.0000   (X_U1.U_Driver_N16773559)    1.0000       
+
+(X_U1.U_Driver_N16776390)    1.0000   (X_U1.U_Driver_N16778144)    0.0000       
+
+(X_U1.U_Driver_N16778240)    1.0000   (X_U1.U_Driver_N16807058)    1.0000       
+
+(X_U1.U_Driver_N16815558)    0.0000   (X_U1.U_Driver_N16840731)    0.0000       
+
+(X_U1.U_Driver_N16851579)    1.0000   (X_U1.U_Driver_N16851759)    0.0000       
+
+(X_U1.U_Driver_N16859689)    0.0000   (X_U1.U_Driver_N16864262)    0.0000       
+
+(X_U1.U_Driver_N16864914)    0.0000   (X_U1.U_Driver_N16901036)    1.2000       
+
+(X_U1.U_Driver_N17066231)    1.0000   (X_U1.U_Driver_N17169433)    1.0000       
+
+(X_U1.U_Driver_N17177973)    0.0000   (X_U1.U_Driver_N17235621)    1.0000       
+
+(X_U1.U_Driver_N17361947)    1.0000   (X_U1.U_Driver_N17394895)    0.0000       
+
+(X_U1.U_Driver_N17401465)    0.0000   (X_U1.U_Driver_N17530440)    0.0000       
+
+(X_U1.U_Driver_VOUT_1_2V)    0.0000   (X_U1.U_EA_SKIPPAUSE_PRE)    1.0000       
+
+(X_U1.U_OFFtimer_PWM_BAR)    1.0000   (X_U1.U_OFFtimer_ZCD_PFM)    0.0000       
+
+(X_U1.X_U_BBMode_U833.ch)    0.0000   (X_U1.X_U_GMI_U2.x3.YINT)    0.0000       
+
+(X_U1.X_U_GMI_U824.YINT1)    0.0000   (X_U1.X_U_GMI_U824.YINT2)    0.0000       
+
+(X_U1.X_U_GMI_U824.YINT3)    1.0000   (X_U1.X_U_GMI_U831.reset)    1.0000       
+
+(X_U1.X_U_Mode_U838.YINT)    0.0000   (X_U1.X_U_Mode_U841.inp1)    0.0000       
+
+(X_U1.X_U_Mode_U841.yin1) 53.99E-30   (X_U1.X_U_Mode_U841.yin2)    0.0000       
+
+(X_U1.X_U_Mode_U841.yin3)-53.99E-30   (X_U1.X_U_Mode_U841.yin4)    0.0000       
+
+(X_U1.U_OFFtimer_BLOCK_ON)    0.0000  (X_U1.U_OFFtimer_BOON_BAR)    0.0000      
+
+(X_U1.X_U_BBMode_U663.my5)    1.0000  (X_U1.X_U_BBMode_U663.qbr)    1.0000      
+
+(X_U1.X_U_BBMode_U663.qqq) 2.002E-15  (X_U1.X_U_BBMode_U664.my5)    1.0000      
+
+(X_U1.X_U_BBMode_U664.qbr)    1.0000  (X_U1.X_U_BBMode_U664.qqq) 2.002E-15      
+
+(X_U1.X_U_BBMode_U665.my5)    1.0000  (X_U1.X_U_BBMode_U665.qbr)    1.0000      
+
+(X_U1.X_U_BBMode_U665.qqq)    -.0096  (X_U1.X_U_Driver_U11.YINT)    1.0000      
+
+(X_U1.X_U_Driver_U12.YINT)    1.0000  (X_U1.X_U_Driver_U13.YINT)    0.0000      
+
+(X_U1.X_U_Driver_U14.YINT)    1.0000  (X_U1.X_U_Driver_U19.YINT)    0.0000      
+
+(X_U1.X_U_Driver_U20.YINT)    0.0000  (X_U1.X_U_Driver_U21.YINT)    0.0000      
+
+(X_U1.X_U_Driver_U24.YINT)    1.0000  (X_U1.X_U_Driver_U25.YINT)    0.0000      
+
+(X_U1.X_U_Driver_U26.YINT)    0.0000  (X_U1.X_U_Driver_U27.YINT)    1.0000      
+
+(X_U1.X_U_Driver_U28.YINT)    0.0000  (X_U1.X_U_Driver_U29.YINT)    0.0000      
+
+(X_U1.X_U_Driver_U3.YINT1)    0.0000  (X_U1.X_U_Driver_U3.YINT2)    0.0000      
+
+(X_U1.X_U_Driver_U3.YINT3)    1.0000  (X_U1.X_U_Driver_U30.YINT)    1.0000      
+
+(X_U1.X_U_Driver_U34.YINT)    0.0000  (X_U1.X_U_Driver_U35.YINT)    0.0000      
+
+(X_U1.X_U_Driver_U5.YINT1)    0.0000  (X_U1.X_U_Driver_U5.YINT2)    0.0000      
+
+(X_U1.X_U_Driver_U5.YINT3)    1.0000  (X_U1.X_U_Driver_U7.YINT1)    0.0000      
+
+(X_U1.X_U_Driver_U7.YINT2)    0.0000  (X_U1.X_U_Driver_U7.YINT3)    1.0000      
+
+(X_U1.X_U_Driver_U9.YINT1)    1.0000  (X_U1.X_U_Driver_U9.YINT2)    1.0000      
+
+(X_U1.X_U_Driver_U9.YINT3)    0.0000  (X_U1.X_U_GMI_U831.reset2)    1.0000      
+
+(X_U1.X_U_OFFtimer_U9.MY5)    1.0000  (X_U1.X_U_OFFtimer_U9.Qbr)    1.0000      
+
+(X_U1.X_U_OFFtimer_U9.Qqq)    -.0100  (X_U1.U_OFFtimer_COM_PHASE)    0.0000     
+
+(X_U1.U_OFFtimer_N16907157)    1.0000 (X_U1.U_OFFtimer_N16907178)    0.0000     
+
+(X_U1.U_OFFtimer_N16907227)    0.0000 (X_U1.U_OFFtimer_N16907229)   10.0000     
+
+(X_U1.U_OFFtimer_N16907236)    1.0000 (X_U1.U_OFFtimer_N16907243)     .3024     
+
+(X_U1.U_OFFtimer_N16907277)   10.0000 (X_U1.U_OFFtimer_N16907313)    1.0000     
+
+(X_U1.U_OFFtimer_N16907329)    1.0000 (X_U1.U_OFFtimer_N16907349)    1.0000     
+
+(X_U1.U_OFFtimer_N16907358)    0.0000 (X_U1.U_OFFtimer_N16907383)   10.0000     
+
+(X_U1.U_OFFtimer_N16907388)    0.0000 (X_U1.U_OFFtimer_N16907399) 1.380E-06     
+
+(X_U1.U_OFFtimer_N16907448)    0.0000 (X_U1.U_OFFtimer_N16907460)     .6000     
+
+(X_U1.U_OFFtimer_N16907504)    0.0000 (X_U1.U_OFFtimer_N16907529)    0.0000     
+
+(X_U1.U_OFFtimer_N16907535)    1.0000 (X_U1.U_OFFtimer_N16907604)    0.0000     
+
+(X_U1.U_OFFtimer_N16907724)   10.0000 (X_U1.U_OFFtimer_N16907775)    1.0000     
+
+(X_U1.U_OFFtimer_N16907967)    1.0000 (X_U1.U_OFFtimer_N16908368)    1.0000     
+
+(X_U1.U_OFFtimer_N16908693)    0.0000 (X_U1.U_OFFtimer_N16908795)    0.0000     
+
+(X_U1.U_OFFtimer_N16908876)    0.0000 (X_U1.U_OFFtimer_N16908893)    0.0000     
+
+(X_U1.U_OFFtimer_N16909053)    1.0000 (X_U1.U_OFFtimer_N16909090)    1.0000     
+
+(X_U1.U_OFFtimer_N16909108)    0.0000 (X_U1.U_OFFtimer_N16909110)    0.0000     
+
+(X_U1.U_OFFtimer_N16909150)    0.0000 (X_U1.U_OFFtimer_N16909153)    0.0000     
+
+(X_U1.U_OFFtimer_N16909203)    0.0000 (X_U1.U_OFFtimer_N16909242)    0.0000     
+
+(X_U1.U_OFFtimer_N16909355)    0.0000 (X_U1.U_OFFtimer_N16909604)    1.0000     
+
+(X_U1.U_OFFtimer_N16910034)    0.0000 (X_U1.U_OFFtimer_N16910101)    1.0000     
+
+(X_U1.U_OFFtimer_N16910125)    0.0000 (X_U1.U_OFFtimer_N16910211)    1.0000     
+
+(X_U1.U_OFFtimer_N16910216)    0.0000 (X_U1.U_OFFtimer_N16910232)    1.0000     
+
+(X_U1.U_OFFtimer_N16910235)     .3024 (X_U1.U_OFFtimer_N16910239)    1.0000     
+
+(X_U1.U_OFFtimer_N16910256)    0.0000 (X_U1.U_OFFtimer_N16910355)    0.0000     
+
+(X_U1.U_OFFtimer_N16910371)    0.0000 (X_U1.U_OFFtimer_N16910382)    0.0000     
+
+(X_U1.U_OFFtimer_N16910385)     .6000 (X_U1.U_OFFtimer_N16910455)    0.0000     
+
+(X_U1.U_OFFtimer_N16910548) 276.1E-09 (X_U1.U_OFFtimer_N16910625)    0.0000     
+
+(X_U1.U_OFFtimer_N16910657)    0.0000 (X_U1.U_OFFtimer_N16910665)-107.3E-30     
+
+(X_U1.U_OFFtimer_N16910771)    1.0000 (X_U1.U_OFFtimer_N16910818)    1.0000     
+
+(X_U1.U_OFFtimer_N16910847)    0.0000 (X_U1.U_OFFtimer_N16910876)    1.0000     
+
+(X_U1.U_OFFtimer_N16910889)    0.0000 (X_U1.U_OFFtimer_N16911021)    0.0000     
+
+(X_U1.U_OFFtimer_N16922544)     .0022 (X_U1.U_OFFtimer_N16922570)   10.0000     
+
+(X_U1.U_OFFtimer_N16997694)    0.0000 (X_U1.U_OFFtimer_N17111743)    1.0000     
+
+(X_U1.U_OFFtimer_N17517103)    0.0000 (X_U1.U_OFFtimer_N17748054)    1.0000     
+
+(X_U1.U_OFFtimer_N17756284)    1.0000 (X_U1.U_OFFtimer_N17757183)    1.0000     
+
+(X_U1.U_OFFtimer_N17779772)    0.0000 (X_U1.U_OFFtimer_N18027008)    1.0000     
+
+(X_U1.U_OFFtimer_N18102460)    0.0000 (X_U1.U_OFFtimer_N18125644)    0.0000     
+
+(X_U1.U_OFFtimer_N18242113)    0.0000 (X_U1.U_OFFtimer_N18242117)-113.4E-30     
+
+(X_U1.U_OFFtimer_N18400174)    1.0000 (X_U1.U_OFFtimer_N18401083)    1.0000     
+
+(X_U1.U_OFFtimer_N18427252)    0.0000 (X_U1.U_OFFtimer_N18741338)    1.0000     
+
+(X_U1.U_OFFtimer_N18753455)    5.0000 (X_U1.U_OFFtimer_N18756756)    0.0000     
+
+(X_U1.U_OFFtimer_N18769058)    0.0000 (X_U1.U_OFFtimer_N18795888)    0.0000     
+
+(X_U1.U_OFFtimer_N19119380)    1.0000 (X_U1.U_OFFtimer_N19165400)    0.0000     
+
+(X_U1.U_OFFtimer_N19200499)    0.0000 (X_U1.U_OFFtimer_N19286930)    0.0000     
+
+(X_U1.U_OFFtimer_N19290411)    0.0000 (X_U1.U_OFFtimer_N19329286)    1.0000     
+
+(X_U1.U_OFFtimer_N19365948)    0.0000 (X_U1.U_OFFtimer_N19372792)    0.0000     
+
+(X_U1.U_OFFtimer_N19391435)    1.0000 (X_U1.U_OFFtimer_N19422688)    1.0000     
+
+(X_U1.U_OFFtimer_N19549984)    0.0000 (X_U1.U_OFFtimer_N19571072)    0.0000     
+
+(X_U1.U_OFFtimer_TOFF_50NS) 10.00E-15 (X_U1.X_U_BBMode_U660.YINT)    0.0000     
+
+(X_U1.X_U_BBMode_U661.YINT)    0.0000 (X_U1.X_U_BBMode_U663.qint) 2.002E-15     
+
+(X_U1.X_U_BBMode_U664.qint) 2.002E-15 (X_U1.X_U_BBMode_U665.qint)    -.0096     
+
+(X_U1.X_U_BBMode_U833.meas)    0.0000 (X_U1.X_U_BBMode_U834.YINT)    0.0000     
+
+(X_U1.X_U_BBMode_U835.YINT)    0.0000 (X_U1.X_U_BBMode_U847.INM1)   -2.6300     
+
+(X_U1.X_U_BBMode_U847.INP1)    0.0000 (X_U1.X_U_BBMode_U847.INP2)     .0500     
+
+(X_U1.X_U_BBMode_U848.INM1)    3.3700 (X_U1.X_U_BBMode_U848.INP1)    0.0000     
+
+(X_U1.X_U_BBMode_U848.INP2)    0.0000 (X_U1.X_U_BBMode_U849.INM1)   -2.9900     
+
+(X_U1.X_U_BBMode_U849.INP1)    0.0000 (X_U1.X_U_BBMode_U849.INP2)     .0100     
+
+(X_U1.X_U_BBMode_U850.INM1)    3.0100 (X_U1.X_U_BBMode_U850.INP1)    0.0000     
+
+(X_U1.X_U_BBMode_U850.INP2)    0.0000 (X_U1.X_U_BBMode_U852.YINT)    0.0000     
+
+(X_U1.X_U_BBMode_U854.YINT)    0.0000 (X_U1.X_U_BBMode_U855.YINT)    1.0000     
+
+(X_U1.X_U_OFFtimer_U12.MY5)    1.0000 (X_U1.X_U_OFFtimer_U12.Qbr)    1.0000     
+
+(X_U1.X_U_OFFtimer_U12.Qqq)    -.0100 (X_U1.X_U_OFFtimer_U759.ch)    0.0000     
+
+(X_U1.X_U_OFFtimer_U760.ch)    0.0000 (X_U1.X_U_OFFtimer_U761.ch)    0.0000     
+
+(X_U1.X_U_OFFtimer_U847.ch)    0.0000 (X_U1.X_U_OFFtimer_U859.ch)    1.0000     
+
+(X_U1.X_U_OFFtimer_U9.Qint)    -.0100 (X_U1.X_U_BBMode_U663.myvss)    0.0000    
+
+(X_U1.X_U_BBMode_U664.myvss)    0.0000                                          
+
+(X_U1.X_U_BBMode_U665.myvss)    0.0000                                          
+
+(X_U1.X_U_BBMode_U833.reset)    1.0000                                          
+
+(X_U1.X_U_BBMode_U839.YINT1)    0.0000                                          
+
+(X_U1.X_U_BBMode_U839.YINT2)    0.0000                                          
+
+(X_U1.X_U_BBMode_U839.YINT3)    0.0000                                          
+
+(X_U1.X_U_BBMode_U840.YINT1)    0.0000                                          
+
+(X_U1.X_U_BBMode_U840.YINT2)    0.0000                                          
+
+(X_U1.X_U_BBMode_U840.YINT3)    0.0000                                          
+
+(X_U1.X_U_BBMode_U841.YINT1)    0.0000                                          
+
+(X_U1.X_U_BBMode_U841.YINT2)    0.0000                                          
+
+(X_U1.X_U_BBMode_U841.YINT3)    0.0000                                          
+
+(X_U1.X_U_BBMode_U845.YINT1)    0.0000                                          
+
+(X_U1.X_U_BBMode_U845.YINT2)    0.0000                                          
+
+(X_U1.X_U_BBMode_U845.YINT3)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U12.Qint)    -.0100                                          
+
+(X_U1.X_U_OFFtimer_U18.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U19.YINT)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U20.YINT)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U21.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U22.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U23.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U24.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U27.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U28.YINT)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U29.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U31.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U35.YINT)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U36.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U37.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U41.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U42.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U45.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U46.YINT)    0.0000                                          
+
+(X_U1.X_U_OFFtimer_U656.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U656.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U656.qqq)    -.0096                                          
+
+(X_U1.X_U_OFFtimer_U657.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U657.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U657.qqq)     .0100                                          
+
+(X_U1.X_U_OFFtimer_U662.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U662.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U662.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U663.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U663.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U663.qqq)    -.0096                                          
+
+(X_U1.X_U_OFFtimer_U664.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U664.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U664.qqq)    -.0096                                          
+
+(X_U1.X_U_OFFtimer_U666.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U666.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U666.qqq)    -.0096                                          
+
+(X_U1.X_U_OFFtimer_U669.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U669.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U669.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U673.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U673.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U673.qqq)    -.0096                                          
+
+(X_U1.X_U_OFFtimer_U674.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U674.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U674.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U678.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U678.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U678.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U682.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U682.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U682.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U684.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U684.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U684.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U687.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U687.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U687.qqq)    -.0096                                          
+
+(X_U1.X_U_OFFtimer_U689.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U689.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U689.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U691.my5)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U691.qbr)    1.0000                                          
+
+(X_U1.X_U_OFFtimer_U691.qqq) 2.002E-15                                          
+
+(X_U1.X_U_OFFtimer_U9.MYVSS)    0.0000                                          
+
+(X_U1.U_OFFtimer_DISCH4_SOME)    0.0000                                         
+
+(X_U1.U_OFFtimer_DISCH5_SOME)    0.0000                                         
+
+(X_U1.U_OFFtimer_DISCH6_SOME)    0.0000                                         
+
+(X_U1.X_U_BBMode_U833.reset2)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U12.MYVSS)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U30.YINT1)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U30.YINT2)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U30.YINT3)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U40.YINT1)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U40.YINT2)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U40.YINT3)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U43.YINT1)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U43.YINT2)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U43.YINT3)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U652.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U653.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U654.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U655.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U656.qint)    -.0096                                         
+
+(X_U1.X_U_OFFtimer_U657.qint)     .0100                                         
+
+(X_U1.X_U_OFFtimer_U660.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U661.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U662.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U663.qint)    -.0096                                         
+
+(X_U1.X_U_OFFtimer_U664.qint)    -.0096                                         
+
+(X_U1.X_U_OFFtimer_U665.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U666.qint)    -.0096                                         
+
+(X_U1.X_U_OFFtimer_U668.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U669.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U672.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U673.qint)    -.0096                                         
+
+(X_U1.X_U_OFFtimer_U674.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U677.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U678.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U681.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U682.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U683.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U684.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U686.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U687.qint)    -.0096                                         
+
+(X_U1.X_U_OFFtimer_U688.Yint)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U689.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U690.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U691.qint) 2.002E-15                                         
+
+(X_U1.X_U_OFFtimer_U692.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U699.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U734.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U735.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U740.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U741.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U742.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U751.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U754.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U759.meas)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U760.meas)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U761.meas)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U762.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U763.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U764.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U765.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U768.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U771.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U772.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U773.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U775.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U779.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U780.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U781.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U833.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U834.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U835.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U836.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U837.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U838.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U845.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U847.meas)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U850.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U851.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U852.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U853.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U854.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U855.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U856.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U857.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U858.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U859.meas)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U861.YINT)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U864.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U865.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U866.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U868.YINT)    0.0000                                         
+
+(X_U1.X_U_OFFtimer_U9.CLKdel)    1.0000                                         
+
+(X_U1.X_U_OFFtimer_U9.CLKint)    0.0000                                         
+
+(X_U1.U_BBMode_TONMAX_DELAYED)    0.0000                                        
+
+(X_U1.U_OFFtimer_PFM_MODE_ACT)    0.0000                                        
+
+(X_U1.X_U_BBMode_U663.x3.YINT)    0.0000                                        
+
+(X_U1.X_U_BBMode_U664.x3.YINT)    0.0000                                        
+
+(X_U1.X_U_BBMode_U665.x3.YINT)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U12.CLKdel)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U12.CLKint)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U651.YINT1)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U651.YINT2)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U651.YINT3)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U656.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U657.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U658.YINT1)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U658.YINT2)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U658.YINT3)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U659.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U659.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U659.YINT3)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U662.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U663.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U664.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U666.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U667.YINT1)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U667.YINT2)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U667.YINT3)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U669.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U673.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U674.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U675.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U675.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U675.YINT3)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U678.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U682.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U684.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U687.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U689.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U691.myvss)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U693.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U693.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U693.YINT3)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U694.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U694.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U694.YINT3)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U737.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U737.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U737.YINT3)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U759.reset)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U760.reset)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U761.reset)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U847.reset)    1.0000                                        
+
+(X_U1.X_U_OFFtimer_U859.reset)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U862.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U862.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U862.YINT3)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U863.YINT1)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U863.YINT2)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U863.YINT3)    0.0000                                        
+
+(X_U1.X_U_OFFtimer_U9.X2.YINT)    0.0000                                        
+
+(X_U1.U_OFFtimer_BUCK_50NS_OFF)    0.0000                                       
+
+(X_U1.U_OFFtimer_LATCH_OUT_DEL)    0.0000                                       
+
+(X_U1.U_OFFtimer_PRE_LDRV1_5NS)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U12.X2.YINT)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U759.reset2)    1.0000                                       
+
+(X_U1.X_U_OFFtimer_U760.reset2)    1.0000                                       
+
+(X_U1.X_U_OFFtimer_U761.reset2)    1.0000                                       
+
+(X_U1.X_U_OFFtimer_U777.N00055)    1.0000                                       
+
+(X_U1.X_U_OFFtimer_U778.N00055)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U847.reset2)    1.0000                                       
+
+(X_U1.X_U_OFFtimer_U859.reset2)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U9.X1.YINT1)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U9.X1.YINT2)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U9.X1.YINT3)    1.0000                                       
+
+(X_U1.X_U_OFFtimer_U9.X3.YINT1)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U9.X3.YINT2)    0.0000                                       
+
+(X_U1.X_U_OFFtimer_U9.X3.YINT3)    0.0000                                       
+
+(X_U1.U_OFFtimer_PWM_RESET_SHOT)    0.0000                                      
+
+(X_U1.U_OFFtimer_TIMER_BB_START)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U12.X1.YINT1)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U12.X1.YINT2)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U12.X1.YINT3)    1.0000                                      
+
+(X_U1.X_U_OFFtimer_U12.X3.YINT1)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U12.X3.YINT2)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U12.X3.YINT3)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U656.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U657.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U662.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U663.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U664.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U666.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U669.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U673.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U674.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U678.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U682.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U684.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U687.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U689.x3.YINT)    0.0000                                      
+
+(X_U1.X_U_OFFtimer_U691.x3.YINT)    0.0000                                      
+
+(X_U1.U_OFFtimer_BOON_TERMINATION)    0.0000                                    
+
+(X_U1.U_OFFtimer_SET_BB_EXIT_BUCK)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603709.Yint)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603728.YINT)    1.0000                                    
+
+(X_U1.X_U_Driver_U1912603729.YINT)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603731.YINT)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603733.YINT)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603734.YINT)    1.0000                                    
+
+(X_U1.X_U_Driver_U1912603735.YINT)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603736.YINT)    0.0000                                    
+
+(X_U1.X_U_Driver_U1912603737.YINT)    0.0000                                    
+
+(X_U1.X_U_OFFtimer_U777.N14322195)    0.0000                                    
+
+(X_U1.X_U_OFFtimer_U778.N14322195)    1.0000                                    
+
+(X_U1.U_OFFtimer_BB_EXIT_BUCK_SHOT)    0.0000                                   
+
+(X_U1.X_U_Driver_U1912603711.YINT1)    0.0000                                   
+
+(X_U1.X_U_Driver_U1912603711.YINT2)    0.0000                                   
+
+(X_U1.X_U_Driver_U1912603711.YINT3)    0.0000                                   
+
+(X_U1.X_U_Driver_U1912603712.YINT1)    1.0000                                   
+
+(X_U1.X_U_Driver_U1912603712.YINT2)    1.0000                                   
+
+(X_U1.X_U_Driver_U1912603712.YINT3)    1.0000                                   
+
+(X_U1.X_U_Driver_U1912603713.YINT1)    1.0000                                   
+
+(X_U1.X_U_Driver_U1912603713.YINT2)    1.0000                                   
+
+(X_U1.X_U_Driver_U1912603713.YINT3)    1.0000                                   
+
+(X_U1.X_U_Driver_U1912603714.YINT1)    0.0000                                   
+
+(X_U1.X_U_Driver_U1912603714.YINT2)    0.0000                                   
+
+(X_U1.X_U_Driver_U1912603714.YINT3)    0.0000                                   
+
+(X_U1.U_OFFtimer_SET_BB_ENTRY_BOOST)    0.0000                                  
+
+(X_U1.U_OFFtimer_TIMER_EXPIRES_INT1)    0.0000                                  
+
+(X_U1.U_OFFtimer_TIMER_EXPIRES_INT5)    0.0000           
+
+
+
+
+    VOLTAGE SOURCE CURRENTS
+    NAME         CURRENT
+
+    V_V1        -2.698E-08
+    V_V2         0.000E+00
+    X_U1.V_U_EA_V6   0.000E+00
+    X_U1.V_U_EA_V3  -7.600E-14
+    X_U1.V_U_EA_V5   0.000E+00
+    X_U1.V_U_EA_V1  -1.201E-12
+    X_U1.V_U_EA_V2   0.000E+00
+    X_U1.V_U_PG_V6   0.000E+00
+    X_U1.V_U_PG_V3   0.000E+00
+    X_U1.V_U_PG_V1   0.000E+00
+    X_U1.V_U_PG_V5   0.000E+00
+    X_U1.V_U_PG_V4   0.000E+00
+    X_U1.V_U_PG_V2   0.000E+00
+    X_U1.V_U_OFFtimer_V19   0.000E+00
+    X_U1.V_U_OFFtimer_V15  -3.209E-04
+    X_U1.V_U_OFFtimer_V9   0.000E+00
+    X_U1.V_U_OFFtimer_V1   0.000E+00
+    X_U1.V_U_OFFtimer_V8   0.000E+00
+    X_U1.V_U_OFFtimer_V20  -1.000E-11
+    X_U1.V_U_OFFtimer_V10  -1.000E-06
+    X_U1.V_U_OFFtimer_V5  -2.000E-03
+    X_U1.V_U_OFFtimer_V16  -2.419E-04
+    X_U1.V_U_OFFtimer_V4   0.000E+00
+    X_U1.V_U_OFFtimer_V6   0.000E+00
+    X_U1.V_U_OFFtimer_V7  -1.000E-09
+    X_U1.V_U_BBMode_V1   0.000E+00
+    X_U1.V_U_BBMode_V2   0.000E+00
+    X_U1.V_U_BBMode_V5   0.000E+00
+    X_U1.V_U_BBMode_V6   0.000E+00
+    X_U1.V_U_Driver_V7   0.000E+00
+    X_U1.V_U_Mode_V5   0.000E+00
+    X_U1.V_U_Mode_V4   0.000E+00
+    X_U1.V_U_Mode_V6   0.000E+00
+    X_U1.V_U_Mode_V1   0.000E+00
+    X_U1.V_U_Mode_V2   0.000E+00
+    X_U1.V_U_Mode_V3   0.000E+00
+    X_U1.X_U_GMI_U2.v1  -1.001E-12
+    X_U1.X_U_GMI_U2.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U684.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U684.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U691.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U691.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U674.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U674.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U687.v1  -1.011E-12
+    X_U1.X_U_OFFtimer_U687.v2  -2.101E-01
+    X_U1.X_U_OFFtimer_U682.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U682.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U689.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U689.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U663.v1  -1.011E-12
+    X_U1.X_U_OFFtimer_U663.v2  -2.101E-01
+    X_U1.X_U_OFFtimer_U673.v1  -1.011E-12
+    X_U1.X_U_OFFtimer_U673.v2  -2.101E-01
+    X_U1.X_U_OFFtimer_U678.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U678.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U656.v1  -1.011E-12
+    X_U1.X_U_OFFtimer_U656.v2  -2.101E-01
+    X_U1.X_U_OFFtimer_U9.V1  -1.011E-12
+    X_U1.X_U_OFFtimer_U9.V2  -5.677E-14
+    X_U1.X_U_OFFtimer_U12.V1  -1.011E-12
+    X_U1.X_U_OFFtimer_U12.V2  -5.677E-14
+    X_U1.X_U_OFFtimer_U664.v1  -1.011E-12
+    X_U1.X_U_OFFtimer_U664.v2  -2.101E-01
+    X_U1.X_U_OFFtimer_U662.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U662.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U666.v1  -1.011E-12
+    X_U1.X_U_OFFtimer_U666.v2  -2.101E-01
+    X_U1.X_U_OFFtimer_U669.v1  -1.001E-12
+    X_U1.X_U_OFFtimer_U669.v2   9.742E-27
+    X_U1.X_U_OFFtimer_U657.v1  -9.910E-13
+    X_U1.X_U_OFFtimer_U657.v2   1.100E-14
+    X_U1.X_U_BBMode_U664.v1  -1.001E-12
+    X_U1.X_U_BBMode_U664.v2   9.743E-27
+    X_U1.X_U_BBMode_U663.v1  -1.001E-12
+    X_U1.X_U_BBMode_U663.v2   9.742E-27
+    X_U1.X_U_BBMode_U665.v1  -1.011E-12
+    X_U1.X_U_BBMode_U665.v2  -2.101E-01
+    X_U1.X_U_Driver_H2.VH_U_Driver_H2   2.396E-08
+    X_U1.X_U_Driver_H1.VH_U_Driver_H1   2.698E-08
+
+    TOTAL POWER DISSIPATION   2.56E-02  WATTS
+
+Reducing minimum delta to make the circuit converge.
+Reducing minimum delta to make the circuit converge.
+
+
+          JOB CONCLUDED
+
+**** 12/13/26 15:46:25 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-Startup"  [ c:\users\dpena\onedrive\documents\github repos\keyboard-v2\pcb\simulations\tps63802dlar 3v3 buck
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+  Total job time (using Solver 1)   =      761.42
+
